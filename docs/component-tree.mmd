@@ -1,0 +1,16 @@
+graph TD
+    App["App.jsx (React Router + AuthContext)"]
+    
+    App --> Navbar["Navbar.jsx (Logo, Search Trigger, Auth Button)"]
+    App --> Home["HomePage.jsx"]
+    App --> Detail["CafeDetailPage.jsx"]
+    App --> AddCafe["AddCafePage.jsx (Protected)"]
+    
+    Home --> FilterBar["FilterBar.jsx (Mobile Horizontal Pills + Toggles)"]
+    Home --> CafeGrid["CafeGrid.jsx"]
+    CafeGrid --> CafeCard["CafeCard.jsx (Photo, Top 3 Metrics, Top 2 Tags)"]
+    
+    Detail --> RatingBars["RatingBreakdown.jsx (7 Metric Progress Bars)"]
+    Detail --> TagCloud["VibeTagCloud.jsx"]
+    Detail --> ReviewList["ReviewList.jsx"]
+    Detail --> ReviewModal["ReviewFormModal.jsx (Protected)"]

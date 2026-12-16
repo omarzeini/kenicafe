@@ -1,0 +1,44 @@
+erDiagram
+    USERS ||--o{ PROFILES : has
+    PROFILES ||--o{ CAFES : submits
+    PROFILES ||--o{ REVIEWS : writes
+    CAFES ||--o{ REVIEWS : receives
+
+    USERS {
+        uuid id PK
+        string email
+    }
+
+    PROFILES {
+        uuid id PK, FK
+        string username
+        timestamp created_at
+    }
+
+    CAFES {
+        uuid id PK
+        string name
+        string neighborhood
+        string address
+        string google_maps_url
+        string hours
+        string image_url
+        uuid created_by FK
+        timestamp created_at
+    }
+
+    REVIEWS {
+        uuid id PK
+        uuid cafe_id FK
+        uuid user_id FK
+        int rating_plugs
+        int rating_wifi
+        int rating_noise
+        int rating_coffee
+        int rating_seating
+        int rating_atmosphere
+        int rating_value
+        text_array tags
+        string comment
+        timestamp created_at
+    }

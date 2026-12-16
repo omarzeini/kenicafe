@@ -1,0 +1,23 @@
+flowchart TD
+    A[Landing / Cafe Directory] --> B{User Action}
+    
+    B -->|Search or Filter| C[Filter by Tag, WiFi, Plugs, Noise]
+    C --> A
+    
+    B -->|Tap Cafe Card| D[Cafe Detail Page]
+    D --> E[View 7-Metric Breakdown & Reviews]
+    
+    B -->|Tap 'Add Cafe'| F{Is Logged In?}
+    E -->|Tap 'Write Review'| F
+    
+    F -->|No| G[Auth Modal: Login / Sign Up]
+    G -->|Success| H[Target Form]
+    F -->|Yes| H
+    
+    H -->|Review Form| I[Rate 7 Metrics + Pick Max 3 Tags + Comment]
+    I --> J[Upsert to Supabase 'reviews']
+    J --> D
+    
+    H -->|New Cafe Form| K[Enter Details + Upload Photo to Storage]
+    K --> L[Insert to Supabase 'cafes']
+    L --> D
