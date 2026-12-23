@@ -6,6 +6,9 @@ body {
 
 @theme {
   --color-brand: #744a32;
+  --color-brand-50: #f8f5ee;
+  --color-brand-100: #ede5d4;
+  --color-brand-200: #ddccab;
   --color-brand-300: #c9ab7b;
   --color-brand-400: #b98f56;
   --color-brand-500: #aa7c48;

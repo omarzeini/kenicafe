@@ -1,5 +1,8 @@
 import Header from "../components/home/header";
 import { Search } from "lucide-react";
+import { FILTERS } from "../lib/constants";
+import CafeCard from "../components/home/cafe-card";
+
 const HomePage = () => {
   return (
     <>
@@ -15,7 +18,7 @@ const HomePage = () => {
             sm:w-5/10
             "
         >
-          Find the right cafe, <br /> For your{" "}
+          Find the right cafe, <br /> for your{" "}
           <span className="text-brand-500">current vibe</span>
         </h1>
 
@@ -30,6 +33,17 @@ const HomePage = () => {
             <Search />
           </button>
         </form>
+        <div className="w-full flex p-1 gap-2">
+          {FILTERS.map((tag) => (
+            <div className="bg-brand-100 text-brand-dark text-xs p-2 rounded-xl cursor-pointer sm:text-sm">
+              {tag}
+            </div>
+          ))}
+        </div>
+
+        <section className="w-full flex flex-col">
+          <CafeCard />
+        </section>
       </main>
     </>
   );
