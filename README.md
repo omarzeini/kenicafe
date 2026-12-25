@@ -40,7 +40,7 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 
 ## Author
 
-**Omar Zeini** — front-end developer based in Kenitra, Morocco.
+**Omar Zeini**, Front-end developer based in Kenitra, Morocco.
 GitHub: https://github.com/omarzeini
 
 ```
